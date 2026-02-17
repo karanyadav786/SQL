@@ -65,10 +65,3 @@ The repository is organized step-by-step to build strong SQL fundamentals and pr
 - Any SQL-supported database environment
 - Basic understanding of databases (recommended)
 
----
-
-## 🚀 How to Use
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/sql.git
